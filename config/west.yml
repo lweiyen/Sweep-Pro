@@ -12,9 +12,9 @@ manifest:
   - name: zmk-vfx-sweep-pro-display
     remote: nxtkb
     revision: cc9e09b4d90ed7e17d96f582904977d60574f878
-  - name: zmk-feature-codex-micro
-    remote: nxtkb
-    revision: 14326d7f7adb129ba44ab44cc5b95a0e3b25ee64
+  #- name: zmk-feature-codex-micro
+  #  remote: nxtkb
+  #  revision: 14326d7f7adb129ba44ab44cc5b95a0e3b25ee64
   - name: zmk-behavior-report
     remote: nxtkb
     revision: 476f43da1f98b4a6150c9c0e499a257bd64a29a0
