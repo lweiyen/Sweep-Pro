@@ -213,6 +213,30 @@
 			layers = <MAC WIN MOUSE>;
 			bindings = <&mkp MCLK>;
 		};
+
+		combo_ef_bspc {
+			timeout-ms = <25>;
+			require-prior-idle-ms = <125>;
+			key-positions = <2 13>;
+			layers = <MAC WIN MOUSE>;
+			bindings = <&kp BSPC>;
+		};
+
+		combo_rf_enter {
+			timeout-ms = <25>;
+			require-prior-idle-ms = <125>;
+			key-positions = <3 13>;
+			layers = <MAC WIN MOUSE>;
+			bindings = <&kp ENTER>;
+		};
+
+		combo_asdf_space {
+			timeout-ms = <25>;
+			require-prior-idle-ms = <125>;
+			key-positions = <10 11 12 13>;
+			layers = <MAC WIN MOUSE>;
+			bindings = <&kp SPACE>;
+		};
 	};
 	
 	keymap {
