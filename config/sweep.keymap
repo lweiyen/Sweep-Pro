@@ -306,7 +306,7 @@
 		};
 	
 		mouse {
-			display-name = "MOUSE";
+			display-name = "MSE";
 			bindings = <
 			&tog MOUSE  &mkp MB4  &mkp MCLK  &mkp MB5   &trans      &msc SCRL_LEFT     &msc SCRL_DOWN    &msc SCRL_UP     &msc SCRL_RIGHT    &tog MOUSE
 			&trans      &trans    &trans     &trans     &trans      &mmv MOVE_LEFT     &mmv MOVE_DOWN    &mmv MOVE_UP     &mmv MOVE_RIGHT    &trans
@@ -318,7 +318,7 @@
 
 #if defined(NXTKB_CODEX_MICRO)
 		codex {
-			display-name = "CODEX";
+			display-name = "CDX";
 			bindings = <
 			CODEX_KEY(CODEX_AGENT_0)  CODEX_KEY(CODEX_AGENT_1)  CODEX_KEY(CODEX_AGENT_2)  CODEX_KEY(CODEX_AGENT_3)  CODEX_KEY(CODEX_AGENT_4)  CODEX_KEY(CODEX_AGENT_5)  &trans  &trans  &trans  CODEX_EXIT
 			CODEX_KEY(CODEX_APPROVE)  CODEX_KEY(CODEX_SPLIT)  CODEX_KEY(CODEX_DECLINE)  CODEX_KEY(CODEX_FAST)  &trans  CODEX_KEY(CODEX_MIC)  CODEX_KEY(CODEX_SEND)  &trans  &trans  &trans
