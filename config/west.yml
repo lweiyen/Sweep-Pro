@@ -4,14 +4,15 @@ manifest:
     url-base: https://github.com/zmkfirmware
   - name: nxtkb
     url-base: https://github.com/nxtkb
+  - name: lweiyen
+    url-base: https://github.com/lweiyen
   projects:
   - name: zmk
     remote: zmkfirmware
     revision: 4de313367288aad5aeaa1243890e40dc813f7008
     import: app/west.yml
   - name: zmk-vfx-sweep-pro-display
-    remote: nxtkb
-    revision: cc9e09b4d90ed7e17d96f582904977d60574f878
+    remote: lweiyen
   #- name: zmk-feature-codex-micro
   #  remote: nxtkb
   #  revision: 14326d7f7adb129ba44ab44cc5b95a0e3b25ee64
