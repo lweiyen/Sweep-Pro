@@ -227,7 +227,7 @@
 			require-prior-idle-ms = <125>;
 			key-positions = <3 12>;
 			layers = <MAC WIN MOUSE>;
-			bindings = <&kp ENTER>;
+			bindings = <&kp DEL>;
 		};
 
 		combo_rf_enter {
