@@ -11,7 +11,7 @@ manifest:
     import: app/west.yml
   - name: zmk-vfx-sweep-pro-display
     remote: nxtkb
-    revision: cc9e09b4d90ed7e17d96f582904977d60574f878
+    revision: 88809b0ba9f8af51e937c90d3c34edb9480e5455
   #- name: zmk-feature-codex-micro
   #  remote: nxtkb
   #  revision: 14326d7f7adb129ba44ab44cc5b95a0e3b25ee64
