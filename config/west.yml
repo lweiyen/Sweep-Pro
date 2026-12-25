@@ -11,7 +11,7 @@ manifest:
     import: app/west.yml
   - name: zmk-vfx-sweep-pro-display
     url: https://github.com/lweiyen/zmk-vfx-sweep-pro-display
-    revision: c81a972229e3554964f1e1995e8ba93a7d2eba1a
+    revision: main
    #- name: zmk-vfx-sweep-pro-display
    # remote: nxtkb
    # revision: cc9e09b4d90ed7e17d96f582904977d60574f878
