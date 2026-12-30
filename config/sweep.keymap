@@ -272,7 +272,7 @@
 		numpad_layer {
 			display-name = "NMP";
 			bindings = <
-			&tog NMP  &msc SCRL_UP    &kp SLCK    &msc SCRL_DOWN        &kp KP_NLCK         &kp KP_N7      &kp KP_N8     &kp KP_N9     &kp KP_MINUS       &tog NMP
+			&tog NMP  &msc MOVE_Y(10)    &kp SLCK    &msc MOVE_Y(-10)     &kp KP_NLCK         &kp KP_N7      &kp KP_N8     &kp KP_N9     &kp KP_MINUS       &tog NMP
 			&kp LSHIFT  &kp PG_UP  &kp UP  &kp PG_DN  &kp KP_DIVIDE      &kp KP_N4     &kp KP_N5     &kp KP_N6  &kp KP_PLUS  &ht RSHIFT ENTER
 			&none  &kp LEFT   &kp DOWN   &kp RIGHT   &kp KP_MULTIPLY      &kp KP_N1      &kp KP_N2    &kp KP_N3   &kp KP_ENTER     &kp BSPC
 			&kp C_MUTE  &lt LEF TAB  &kp SPACE     &kp KP_N0 &lt RIG KP_DOT  &studio_unlock
